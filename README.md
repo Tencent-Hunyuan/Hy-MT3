@@ -316,6 +316,10 @@ Hy-MT3 supports 102 languages, including the 38 languages already supported by H
 | Scottish Gaelic | `gd` | 苏格兰盖尔语 | Nepali | `ne` | 尼泊尔语 |  |  |  |
 
 
+## Community Projects
+
+- **[LinguaGacha](https://github.com/neavo/LinguaGacha)** (by [@neavo](https://github.com/neavo)): Translation-specialized AGENT Harness supporting one-click automatic translation across manga, games (RPGMaker, RenPy, Unity, Godot, etc.), audio/video (ASMR, anime, films), e-books, and subtitles. Includes built-in Hy-MT3 support with official instruction templates and glossary injection.
+
 ## Citing Hy-MT3
 
 ```bibtex

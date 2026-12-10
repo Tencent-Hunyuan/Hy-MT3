@@ -315,6 +315,10 @@ Hy-MT3 共支持 102 个语种，包括 Hy-MT2 已支持的 38 个语种和 64 �
 | Scottish Gaelic | `gd` | 苏格兰盖尔语 | Nepali | `ne` | 尼泊尔语 |  |  |  |
 
 
+## 社区生态项目
+
+- **[LinguaGacha](https://github.com/neavo/LinguaGacha)**（by [@neavo](https://github.com/neavo)）：翻译特化的 AGENT Harness，支持漫画、游戏（RPGMaker / RenPy / Unity / Godot 等）、音视频（ASMR / 动画 / 影视）、电子书与字幕等全格式一键自动翻译；已内置 Hy-MT3 官方支持，适配官方翻译指令模板与术语表注入。
+
 ## 引用 Hy-MT3
 
 ```bibtex
