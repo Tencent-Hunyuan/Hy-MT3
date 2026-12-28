@@ -89,7 +89,10 @@ def _fatal_signal_handler(signum, frame):
 
 def _install_signal_handlers():
     """Install handlers for SIGBUS and SIGSEGV in the current process."""
-    for sig in (signal.SIGBUS, signal.SIGSEGV):
+    for name in ("SIGBUS", "SIGSEGV"):
+        sig = getattr(signal, name, None)
+        if sig is None:
+            continue
         try:
             signal.signal(sig, _fatal_signal_handler)
         except (OSError, ValueError):
