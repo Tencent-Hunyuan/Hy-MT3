@@ -52,6 +52,7 @@ import time
 import traceback
 from collections import OrderedDict, defaultdict
 from multiprocessing import Pool
+from pathlib import Path
 
 import torch
 
@@ -487,6 +488,12 @@ def main():
 
     if not os.path.isdir(input_dir):
         raise FileNotFoundError(f"Input directory not found: {input_dir}")
+
+    # The final asset copy walks the input and replaces destination subtrees.
+    src_root = Path(input_dir).resolve()
+    dst_root = Path(output_dir).resolve()
+    if src_root == dst_root or src_root in dst_root.parents or dst_root in src_root.parents:
+        raise ValueError("Checkpoint input and output directories must not overlap")
 
     os.makedirs(output_dir, exist_ok=True)
 
